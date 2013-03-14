@@ -1,1 +1,13 @@
-Welcome to the RDruid wiki!
+RDruid is a [Druid](https://github.com/metamx/druid/wiki) connector for R
+
+## Getting Started
+
+### Installation
+
+To install the latest version of RDruid, it's easiest to use the `devtools` package:
+
+```r
+# install.packages("devtools")
+library(devtools)
+install_github("RDruid", "metamx")
+```
