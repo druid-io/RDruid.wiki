@@ -11,3 +11,7 @@ To install the latest version of RDruid, it's easiest to use the `devtools` pack
 library(devtools)
 install_github("RDruid", "metamx")
 ```
+
+## Examples
+
+See our [examples](Examples) page for some code.
