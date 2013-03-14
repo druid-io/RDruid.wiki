@@ -1,4 +1,4 @@
-## Examples
+## Timeseries query
 
 ```r
 # Number of edits and average number of characters added / deleted for a given wikipedia page
@@ -24,6 +24,7 @@ druid.query.timeseries(
 )
 ```
 
+## GroupBy Query
 ```r
 # Group wikipedia edits and delta by day, language, and user
 druid.query.groupBy(
