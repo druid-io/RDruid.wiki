@@ -1,4 +1,4 @@
-RDruid is a [Druid](https://github.com/metamx/druid/wiki) connector for R
+[Druid](https://github.com/metamx/druid/wiki) connector for R
 
 ## Getting Started
 
