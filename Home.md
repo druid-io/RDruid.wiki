@@ -14,4 +14,4 @@ install_github("RDruid", "metamx")
 
 ## Examples
 
-See our [examples](wiki/Examples) page for some code.
+See our [examples](wiki/Examples) page for some sample queries.
