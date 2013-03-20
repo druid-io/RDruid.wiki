@@ -6,7 +6,7 @@ RDruid is a [Druid](https://github.com/metamx/druid/wiki) connector for R.
 
 To install the latest version of RDruid, it's easiest to use the `devtools` package:
 
-```r
+``` r
 # install.packages("devtools")
 library(devtools)
 install_github("RDruid", "metamx")
