@@ -43,7 +43,7 @@ druid.query.groupBy(
   ),
   filter       =   dimension("namespace") == "article"
                  & dimension("page") == "85th_Academy_Awards",
-  having       = aggregation("change") > 1000, 
+  having       = aggregation("change") >= 1000, 
   granularity  = granularity("P1D", timeZone="America/Los_Angeles"),
   dimensions   = c("language", "user")
 )
