@@ -1,3 +1,8 @@
+```
+# load up the library
+library("RDruid")
+```
+
 ## Timeseries query
 
 ```r
