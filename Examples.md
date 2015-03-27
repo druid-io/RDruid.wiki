@@ -1,4 +1,4 @@
-```
+```r
 # load up the library
 library("RDruid")
 ```
